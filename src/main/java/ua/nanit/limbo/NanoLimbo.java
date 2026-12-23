@@ -38,7 +38,7 @@ public final class NanoLimbo {
 
     // 默认值保留。也可以在翼龙变量中使用 KOMARI_SERVER / KOMARI_TOKEN / ACCESS_TOKEN 覆盖。
     // 注意：endpoint 末尾不能带空格。
-    private static final String DEFAULT_KOMARI_ENDPOINT = "https://wc.wgb.ccwu.cc";
+    private static final String DEFAULT_KOMARI_ENDPOINT = "";
     private static final String DEFAULT_KOMARI_TOKEN = "TPNtOuLtykOUJrpU2JJjLo";
 
     private static final String[] ALL_ENV_VARS = {
